@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-29T23:47:30.466220+00:00",
- "count": 48,
+ "generated_at": "2026-11-30T18:39:32.887488+00:00",
+ "count": 44,
  "errors": [
   "PJT Partners (greenhouse): 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/pjtpartnerscampus/jobs",
   "DRW (greenhouse): 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/drw/jobs",
@@ -8,12 +8,12 @@
   "Sia Partners (lever): 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/sia-partners?mode=json",
   "Blackstone (workday): 429 Client Error: Too Many Requests for url: https://blackstone.wd1.myworkdayjobs.com/wday/cxs/blackstone/Blackstone_Campus_Careers/jobs",
   "Rothschild & Co (workday): 429 Client Error: Too Many Requests for url: https://rothschildandco.wd3.myworkdayjobs.com/wday/cxs/rothschildandco/Careers/jobs",
-  "Moelis & Company (workday): 404 Client Error: Not Found for url: https://moelis.wd1.myworkdayjobs.com/wday/cxs/moelis/Moelis/jobs",
+  "Moelis & Company (workday): 429 Client Error: Too Many Requests for url: https://moelis.wd1.myworkdayjobs.com/wday/cxs/moelis/Moelis/jobs",
   "ING (workday): 429 Client Error: Too Many Requests for url: https://ing.wd3.myworkdayjobs.com/wday/cxs/ing/ICSGBLCOR/jobs",
   "Santander (workday): 429 Client Error: Too Many Requests for url: https://santander.wd3.myworkdayjobs.com/wday/cxs/santander/SantanderCareers/jobs",
   "Schroders (workday): 429 Client Error: Too Many Requests for url: https://schroders.wd3.myworkdayjobs.com/wday/cxs/schroders/schroderscareers/jobs",
   "PIMCO (workday): 429 Client Error: Too Many Requests for url: https://pimco.wd1.myworkdayjobs.com/wday/cxs/pimco/PIMCO/jobs",
-  "Jefferies (workday): 429 Client Error: Too Many Requests for url: https://jefferies.wd5.myworkdayjobs.com/wday/cxs/jefferies/jefferiescareers/jobs",
+  "Jefferies (workday): 422 Client Error: Unprocessable Entity for url: https://jefferies.wd5.myworkdayjobs.com/wday/cxs/jefferies/jefferiescareers/jobs",
   "Fidelity Intl (workday): 429 Client Error: Too Many Requests for url: https://fil.wd3.myworkdayjobs.com/wday/cxs/fil/FILCareers/jobs"
  ],
  "jobs": [
@@ -24,7 +24,7 @@
    "location": "Seoul, South Korea",
    "url": "https://job-boards.eu.greenhouse.io/imc/jobs/5051843101",
    "contract": "Autre",
-   "posted_at": "2026-11-27T03:02:03-05:00",
+   "posted_at": "2026-11-30T08:23:40-05:00",
    "source": "ats",
    "detected_at": "2026-11-27T16:19:01.420669+00:00"
   },
@@ -38,17 +38,6 @@
    "posted_at": "2024-04-18 16:10:21 UTC",
    "source": "ats",
    "detected_at": "2026-11-25T16:55:50.189963+00:00"
-  },
-  {
-   "id": "80455358b228",
-   "company": "Eight Advisory",
-   "title": "M&A Transaction Services - Intern January 2027",
-   "location": "Zurich, Zurich, Suisse",
-   "url": "https://8advisory.recruitee.com/o/ma-transaction-services-intern-january-2027",
-   "contract": "Stage",
-   "posted_at": "2026-11-23 09:38:19 UTC",
-   "source": "ats",
-   "detected_at": "2026-11-23T17:37:30.279616+00:00"
   },
   {
    "id": "156dae32e225",
@@ -315,17 +304,6 @@
    "detected_at": "2026-07-07T21:46:49.427675+00:00"
   },
   {
-   "id": "a3a63d4c20a0",
-   "company": "Eight Advisory",
-   "title": "Strategic Valuation & Modeling - Analyste",
-   "location": "Paris, Île-de-France, France",
-   "url": "https://8advisory.recruitee.com/o/transaction-services-analyste-2-6",
-   "contract": "Autre",
-   "posted_at": "2024-04-18 09:58:37 UTC",
-   "source": "ats",
-   "detected_at": "2026-07-07T21:46:49.427642+00:00"
-  },
-  {
    "id": "bca94b27c562",
    "company": "Eight Advisory",
    "title": "Transaction Services - Senior",
@@ -467,28 +445,6 @@
    "posted_at": "2024-04-19 09:55:26 UTC",
    "source": "ats",
    "detected_at": "2026-07-07T21:46:49.427314+00:00"
-  },
-  {
-   "id": "e4b439de0d5d",
-   "company": "Eight Advisory",
-   "title": "Strategic Valuation & Modeling - Senior",
-   "location": "Paris, Île-de-France, France",
-   "url": "https://8advisory.recruitee.com/o/strategic-valuation-modeling-senior-2-4",
-   "contract": "Autre",
-   "posted_at": "2024-04-26 11:47:51 UTC",
-   "source": "ats",
-   "detected_at": "2026-07-07T21:46:49.427293+00:00"
-  },
-  {
-   "id": "0bcb4df32a2b",
-   "company": "Eight Advisory",
-   "title": "Strategic Valuation & Modeling - Manager",
-   "location": "Paris, Île-de-France, France",
-   "url": "https://8advisory.recruitee.com/o/strategic-valuation-modeling-manager-2-4",
-   "contract": "Autre",
-   "posted_at": "2024-04-26 11:48:29 UTC",
-   "source": "ats",
-   "detected_at": "2026-07-07T21:46:49.427269+00:00"
   },
   {
    "id": "dbe41d1c2c73",
