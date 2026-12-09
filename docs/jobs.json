@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-09T03:24:35.747072+00:00",
- "count": 44,
+ "generated_at": "2026-12-09T20:10:50.241960+00:00",
+ "count": 43,
  "errors": [
   "PJT Partners (greenhouse): 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/pjtpartnerscampus/jobs",
   "DRW (greenhouse): 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/drw/jobs",
@@ -49,17 +49,6 @@
    "posted_at": "2024-06-07 15:02:28 UTC",
    "source": "ats",
    "detected_at": "2026-10-13T13:47:50.332896+00:00"
-  },
-  {
-   "id": "0ab36a7eb138",
-   "company": "Eight Advisory",
-   "title": "Strategic Valuation & Modeling - Intern 2027",
-   "location": "Munich, Bavière, Allemagne",
-   "url": "https://8advisory.recruitee.com/o/strategic-valuation-modeling-intern-2027",
-   "contract": "Stage",
-   "posted_at": "2026-04-29 13:04:55 UTC",
-   "source": "ats",
-   "detected_at": "2026-10-13T13:47:50.332645+00:00"
   },
   {
    "id": "52daaaba376c",
