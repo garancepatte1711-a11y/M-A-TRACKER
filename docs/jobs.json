@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T22:07:17.004146+00:00",
+ "generated_at": "2026-12-11T22:59:49.680359+00:00",
  "count": 43,
  "errors": [
   "PJT Partners (greenhouse): 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/pjtpartnerscampus/jobs",
@@ -14,7 +14,7 @@
   "Schroders (workday): 429 Client Error: Too Many Requests for url: https://schroders.wd3.myworkdayjobs.com/wday/cxs/schroders/schroderscareers/jobs",
   "PIMCO (workday): 429 Client Error: Too Many Requests for url: https://pimco.wd1.myworkdayjobs.com/wday/cxs/pimco/PIMCO/jobs",
   "Jefferies (workday): 429 Client Error: Too Many Requests for url: https://jefferies.wd5.myworkdayjobs.com/wday/cxs/jefferies/jefferiescareers/jobs",
-  "Fidelity Intl (workday): 429 Client Error: Too Many Requests for url: https://fil.wd3.myworkdayjobs.com/wday/cxs/fil/FILCareers/jobs"
+  "Fidelity Intl (workday): 404 Client Error: Not Found for url: https://fil.wd3.myworkdayjobs.com/wday/cxs/fil/FILCareers/jobs"
  ],
  "jobs": [
   {
