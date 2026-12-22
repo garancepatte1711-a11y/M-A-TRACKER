@@ -1,11 +1,12 @@
 {
- "generated_at": "2026-12-22T13:40:02.666811+00:00",
- "count": 46,
+ "generated_at": "2026-12-22T22:49:43.212376+00:00",
+ "count": 43,
  "errors": [
   "PJT Partners (greenhouse): 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/pjtpartnerscampus/jobs",
   "DRW (greenhouse): 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/drw/jobs",
   "Evercore Campus (greenhouse): 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/evercore/jobs",
   "Sia Partners (lever): 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/sia-partners?mode=json",
+  "Blackstone (workday): 429 Client Error: Too Many Requests for url: https://blackstone.wd1.myworkdayjobs.com/wday/cxs/blackstone/Blackstone_Campus_Careers/jobs",
   "Rothschild & Co (workday): 429 Client Error: Too Many Requests for url: https://rothschildandco.wd3.myworkdayjobs.com/wday/cxs/rothschildandco/Careers/jobs",
   "Moelis & Company (workday): 429 Client Error: Too Many Requests for url: https://moelis.wd1.myworkdayjobs.com/wday/cxs/moelis/Moelis/jobs",
   "ING (workday): 429 Client Error: Too Many Requests for url: https://ing.wd3.myworkdayjobs.com/wday/cxs/ing/ICSGBLCOR/jobs",
@@ -17,48 +18,15 @@
  ],
  "jobs": [
   {
-   "id": "dec81db5ce46",
-   "company": "Blackstone",
-   "title": "2027 Blackstone Real Estate Partners Summer Analyst – Acquisitions, Asset Management, Capital Markets and Core+ (London)",
-   "location": "London",
-   "url": "https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Campus_Careers/job/London/XMLNAME-2027-Blackstone-Real-Estate-Partners-Summer-Analyst---Acquisitions--Asset-Management--Capital-Markets-and-Core---London-_43155",
-   "contract": "Stage",
-   "posted_at": null,
-   "source": "ats",
-   "detected_at": "2026-12-22T13:39:54.293617+00:00"
-  },
-  {
-   "id": "1c945808c18a",
-   "company": "Blackstone",
-   "title": "2027 Blackstone Private Equity Summer Associate / Senior Associate, Tokyo",
-   "location": "Tokyo",
-   "url": "https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Campus_Careers/job/Tokyo/XMLNAME-2027-Blackstone-Private-Equity-Summer-Associate---Senior-Associate--Tokyo_45596",
-   "contract": "CDI",
-   "posted_at": null,
-   "source": "ats",
-   "detected_at": "2026-12-22T13:39:54.293537+00:00"
-  },
-  {
-   "id": "c7a6421b7bca",
-   "company": "Blackstone",
-   "title": "2027 Blackstone Real Estate Debt Strategies Summer Analyst - Private Investments & Capital Markets (London)",
-   "location": "London",
-   "url": "https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Campus_Careers/job/London/XMLNAME-2027-Blackstone-Real-Estate-Debt-Strategies-Summer-Analyst---Private-Investments---Capital-Markets--London-_43199",
-   "contract": "Stage",
-   "posted_at": null,
-   "source": "ats",
-   "detected_at": "2026-12-22T13:39:54.293477+00:00"
-  },
-  {
-   "id": "5304f112e08d",
+   "id": "52daaaba376c",
    "company": "Eight Advisory",
-   "title": "Strategic Valuation & Modeling - Analyst from Q4 2027",
+   "title": "Strategic Valuation & Modeling - Analyst",
    "location": "Munich, Bavière, Allemagne",
-   "url": "https://8advisory.recruitee.com/o/strategic-valuation-modeling-analyst-from-q4-2027",
+   "url": "https://8advisory.recruitee.com/o/strategic-valuation-modeling-analyst-3",
    "contract": "CDI",
    "posted_at": "2025-08-01 13:06:09 UTC",
    "source": "ats",
-   "detected_at": "2026-12-22T13:39:43.872061+00:00"
+   "detected_at": "2026-12-22T22:49:24.801287+00:00"
   },
   {
    "id": "d6703843ccfb",
