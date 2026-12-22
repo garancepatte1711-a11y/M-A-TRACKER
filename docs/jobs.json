@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T00:10:37.877205+00:00",
+ "generated_at": "2026-12-22T13:40:02.666811+00:00",
  "count": 46,
  "errors": [
   "PJT Partners (greenhouse): 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/pjtpartnerscampus/jobs",
@@ -25,7 +25,7 @@
    "contract": "Stage",
    "posted_at": null,
    "source": "ats",
-   "detected_at": "2026-12-22T00:10:29.812292+00:00"
+   "detected_at": "2026-12-22T13:39:54.293617+00:00"
   },
   {
    "id": "1c945808c18a",
@@ -36,7 +36,7 @@
    "contract": "CDI",
    "posted_at": null,
    "source": "ats",
-   "detected_at": "2026-12-22T00:10:29.812216+00:00"
+   "detected_at": "2026-12-22T13:39:54.293537+00:00"
   },
   {
    "id": "c7a6421b7bca",
@@ -47,7 +47,18 @@
    "contract": "Stage",
    "posted_at": null,
    "source": "ats",
-   "detected_at": "2026-12-22T00:10:29.812165+00:00"
+   "detected_at": "2026-12-22T13:39:54.293477+00:00"
+  },
+  {
+   "id": "5304f112e08d",
+   "company": "Eight Advisory",
+   "title": "Strategic Valuation & Modeling - Analyst from Q4 2027",
+   "location": "Munich, Bavière, Allemagne",
+   "url": "https://8advisory.recruitee.com/o/strategic-valuation-modeling-analyst-from-q4-2027",
+   "contract": "CDI",
+   "posted_at": "2025-08-01 13:06:09 UTC",
+   "source": "ats",
+   "detected_at": "2026-12-22T13:39:43.872061+00:00"
   },
   {
    "id": "d6703843ccfb",
@@ -81,17 +92,6 @@
    "posted_at": "2024-06-07 15:02:28 UTC",
    "source": "ats",
    "detected_at": "2026-10-13T13:47:50.332896+00:00"
-  },
-  {
-   "id": "52daaaba376c",
-   "company": "Eight Advisory",
-   "title": "Strategic Valuation & Modeling - Analyst",
-   "location": "Munich, Bavière, Allemagne",
-   "url": "https://8advisory.recruitee.com/o/strategic-valuation-modeling-analyst-3",
-   "contract": "CDI",
-   "posted_at": "2025-08-01 13:06:09 UTC",
-   "source": "ats",
-   "detected_at": "2026-10-13T13:47:50.332632+00:00"
   },
   {
    "id": "f49bfc0607bc",
